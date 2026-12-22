@@ -3,6 +3,13 @@
 See the full list of recent releases and features added on the
 [Github releases page](https://github.com/PranayAgarwal/vscode-hack/releases).
 
+## [3.1.2](https://github.com/slackhq/vscode-hack/compare/v3.1.1...v3.1.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* highlight [@property](https://github.com/property), [@method](https://github.com/method) and other PHPDoc tags in docblocks ([#298](https://github.com/slackhq/vscode-hack/issues/298)) ([a37c397](https://github.com/slackhq/vscode-hack/commit/a37c397c96b9acf7fc63c3f0cf300e0774b26a54))
+
 ## [3.1.1](https://github.com/slackhq/vscode-hack/compare/v3.1.0...v3.1.1) (2026-07-07)
 
 
